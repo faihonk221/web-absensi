@@ -74,7 +74,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login Admin - SMKN 40 Jakarta</title>
+    <title>Login Admin - MI NURUL FALLAH</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <style>
@@ -103,12 +103,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <div class="max-w-md w-full mx-4 relative z-10">
         <!-- Logo & Title -->
         <div class="text-center mb-8">
-            <img src="../assets/default/logo-smk40.png" alt="SMKN 40"
+            <img src="../assets/default/logo-smk40.png" alt="MI NURUL FALLAH"
                 class="h-24 mx-auto mb-4 drop-shadow-[0_0_15px_rgba(147,51,234,0.5)]">
             <h2 class="text-3xl font-bold text-white mb-2 text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-purple-600">
                 Login Admin
             </h2>
-            <p class="text-gray-400">Sistem Absensi SMKN 40 Jakarta</p>
+            <p class="text-gray-400">Sistem Absensi MI NURUL FALLAH</p>
         </div>
 
         <!-- Login Form -->
@@ -165,7 +165,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
         <!-- Footer -->
         <div class="text-center mt-8 text-gray-400 text-sm">
-            <p>&copy; <?= date('Y') ?> SMKN 40 Jakarta</p>
+            <p>&copy; <?= date('Y') ?> MI NURUL FALLAH</p>
             <p class="mt-1 text-gray-500">Sistem Informasi Absensi Siswa</p>
         </div>
     </div>

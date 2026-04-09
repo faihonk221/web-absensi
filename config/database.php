@@ -4,8 +4,8 @@ session_start();
 // Database configuration
 $db_host = 'localhost';
 $db_name = 'absensi_siswa';
-$db_user = 'root';
-$db_pass = '';
+$db_user = 'webuser';
+$db_pass = 'webpass';
 
 try {
     // Create PDO connection
